@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Corbin Moseman
 
-<!--
-**corbooo/corbooo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the University of Houston–Clear Lake, graduating in Fall 2027.
 
-Here are some ideas to get you started:
+I develop full-stack mobile, web, and desktop applications, with interests in backend engineering, systems integration, and software architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+- **OnHand** — Collaborative shopping and inventory management application.
+- **CMCore** — Windows and Android workstation management suite.
+- **MacroCoach** — Data analytics API and desktop application.
+- **StatSide** — React-based soccer analytics application.
+
+## Technologies
+
+C# · Python · Java · TypeScript · React Native · FastAPI · .NET · PostgreSQL · Git
+
+## Connect
+
+- Portfolio: https://corbinm.com
+- LinkedIn: https://linkedin.com/in/corbinmoseman
+
+Currently seeking Summer 2027 software engineering internship opportunities.
